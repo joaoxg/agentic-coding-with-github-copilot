@@ -18,7 +18,7 @@ Device requirement
 * Visual Studio Code [(VSCode)](https://code.visualstudio.com/download?_exp_download=d53503e735)
 
     * VSCode extensions:
-       * GitHub Copilot
+       * [GitHub Copilot](https://code.visualstudio.com/docs/setup/copilot#_set-up-copilot-in-vs-code)
 
 * [Python](https://www.python.org/downloads/)
 
