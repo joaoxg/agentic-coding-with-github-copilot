@@ -16,7 +16,7 @@ In this short exercise, you will use a chat-based LLM to solve a small solving t
 
 ### Step 1 — Plan
 
-Copy-paste the problem statement into the chatbot and add this sentence to the prompt:
+Copy-paste the problem statement into the chatbot together with the following sentence to the prompt:
 
 > “Before writing code, explain how you would approach this task step by step.”
 
@@ -24,7 +24,7 @@ Copy-paste the problem statement into the chatbot and add this sentence to the p
 
 ### Step 2 — Act
 
-Ask the model to generate the code. Copy the code into your editor (VS Code, Jupyter, etc.) and run it.
+Check the plan and ask the model to generate the code. Copy the code into a python file (e.g. csv_reader.py) in your editor (VS Code, Jupyter, etc.) and run it on the file sample_data_exercise1.csv.
 
 ***
 
@@ -62,3 +62,19 @@ Ask yourself these questions:
 *   What context did the model not have?
 *   Where did *you* need to intervene?
 *   How much copy‑paste was involved?
+
+
+# Expected output
+
+How each sample should be handled:
+
+| Sample | Input               | Mean  | Why                                                              |
+|---     |---                  |---    |---                                                               |
+| S01    | 10.5, 11.2, 9.8     | 10.5  | Normal case.                                                     |
+| S02    | 20.0, 19.5          | 19.75 | Normal case.                                                     |
+| S03    | 5.1, (empty), 4.9   | 5.0   | The empty value is skipped, so the mean is over 2 values, not 3. |
+| S04    | abc, 7.0, 8.0       | 7.5   | The non-numeric value is skipped, with a warning.                |
+| S05    | 15.0                | 15.0  | A single row is fine.                                            |
+| S06    | -3.2, 3.2           | 0.0   | Negative values are kept.                                        |
+| s01    | 12.0                | 12.0  | Treated as separate from S01, since ids are case-sensitive.      |
+| S07    | ` 6.5`              | 6.5   | The leading space is stripped before conversion.                 |
