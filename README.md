@@ -51,6 +51,9 @@ Lesson overview
 >
 > <i class="fa fa-bookmark"></i> **Description**  
 > Are you ready to go beyond simple chat-based coding and unlock the power of structured, agentic workflows? In this hands-on workshop, you'll learn how to move beyond chat-based coding and design structured, agentic coding workflows. Using GitHub Copilot, you will learn to write effective prompts, leverage LLMs for multi-file coding tasks, and design workflows that plan, act, and iterate safely. You’ll also explore how to evaluate agent outputs, implement guardrails, and address important risks and governance issues. By the end of the training, you'll be able to use LLMs for structured coding tasks, design robust agentic workflows, and enhance productivity in your own projects.
+
+You can find the presentation that goes along with this material in the [presentation folder](./docs/presentation/).
+
 > 
 > <i class="fa fa-arrow-right"></i> **Learning Outcomes:**
 > By the end of the course, learners will be able to:
