@@ -7,6 +7,8 @@
 !.github/agents/**
 !.github/prompts/
 !.github/prompts/**
+!.github/skills/
+!.github/skills/**
 
 # Customization for cline
 .agents/
