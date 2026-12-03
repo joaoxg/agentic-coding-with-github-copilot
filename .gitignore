@@ -1,8 +1,12 @@
-# Customization for copilot
-.github/
+# Ignore everything inside .github
+.github/*
+
+# Keep these
 !.github/copilot-instructions.md
 !.github/agents/
+!.github/agents/**
 !.github/prompts/
+!.github/prompts/**
 
 # Customization for cline
 .agents/

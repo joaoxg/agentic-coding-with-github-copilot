@@ -1,0 +1,1 @@
+Always use argparse for command-line arguments. Always include numpy-style docstrings for functions.
