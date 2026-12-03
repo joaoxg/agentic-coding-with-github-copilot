@@ -1,5 +1,8 @@
 # Customization for copilot
 .github/
+!.github/copilot-instructions.md
+!.github/agents
+!.github/prompts
 
 # Customization for cline
 .agents/
