@@ -7,10 +7,14 @@ def build_kmer_index(reference, k=15):
         index[kmer].append(i)
     return index
 
-def align_read(read_seq, reference, kmer_index, k=15):
+def align_read(read_seq, reference, kmer_index, k=15, max_mismatches=1):
     read_kmer = read_seq[:k]
     if read_kmer in kmer_index:
         for pos in kmer_index[read_kmer]:
-            if reference[pos:pos+len(read_seq)] == read_seq:
+            reference_segment = reference[pos:pos+len(read_seq)]
+            if len(reference_segment) == len(read_seq) and sum(
+                read_base != reference_base
+                for read_base, reference_base in zip(read_seq, reference_segment)
+            ) <= max_mismatches:
                 return pos
     return -1
