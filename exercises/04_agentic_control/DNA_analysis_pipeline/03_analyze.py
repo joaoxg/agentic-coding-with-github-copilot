@@ -7,9 +7,8 @@ def analyze(protein):
         if aa in hydrophobic:
             count += 1
     
-    # Intentional bug: concatenating string and int
-    print("Total amino acids: " + len(protein))
-    print("Hydrophobic count: " + count)
+    print(f"Total amino acids: {len(protein)}")
+    print(f"Hydrophobic count: {count}")
 
 if __name__ == "__main__":
     if len(sys.argv) > 1:
